@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Snake</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <div>
+          <h1>Classic Snake</h1>
+          <p class="subtitle">Use arrow keys or WASD. Eat food to grow.</p>
+        </div>
+        <div class="scoreboard">
+          <span>Score</span>
+          <strong id="score">0</strong>
+        </div>
+      </header>
+
+      <section class="board-section">
+        <div class="board" id="board" role="grid" aria-label="Snake board"></div>
+        <div class="status" id="status" aria-live="polite"></div>
+        <div class="controls">
+          <button class="control" data-direction="up" aria-label="Move up">▲</button>
+          <div class="control-row">
+            <button class="control" data-direction="left" aria-label="Move left">◀</button>
+            <button class="control" data-direction="down" aria-label="Move down">▼</button>
+            <button class="control" data-direction="right" aria-label="Move right">▶</button>
+          </div>
+        </div>
+        <div class="actions">
+          <button id="restart" class="primary">Restart</button>
+          <button id="pause" class="secondary">Pause</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="snake.js"></script>
+  </body>
+</html>
